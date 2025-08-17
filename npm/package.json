@@ -1,0 +1,22 @@
+{
+  "name": "this.blockchain",
+  "version": "1.0.1",
+  "description": "blockchains DataStructures for All.This",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/neurons-me/this.blockchain.git"
+  },
+  "keywords": [
+    "blockchains"
+  ],
+  "author": "suiGn",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/neurons-me/this.blockchain/issues"
+  },
+  "homepage": "https://github.com/neurons-me/this.blockchain#readme"
+}

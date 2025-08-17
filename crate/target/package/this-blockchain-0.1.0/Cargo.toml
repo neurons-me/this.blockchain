@@ -28,9 +28,9 @@ keywords = [
     "Data",
 ]
 categories = [
-    "blockchain",
-    "crypto",
-    "decentralization",
+    "cryptography::cryptocurrencies",
+    "data-structures",
+    "network-programming",
 ]
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/neurons-me/this.audio"

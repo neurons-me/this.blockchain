@@ -9,5 +9,5 @@ repository = "https://github.com/neurons-me/this.audio"
 homepage = "https://neurons.me"
 readme = "README.md"
 keywords = ["blockchain", "Data"]
-categories = ["blockchain", "crypto", "decentralization"]
+categories = ["cryptography::cryptocurrencies", "data-structures", "network-programming"]
 [dependencies]
